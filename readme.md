@@ -1,11 +1,152 @@
-# 💫 About Me:
-💻 Software Engineering Student | Full-Stack Developer<br>🚀 Passionate about building scalable web applications and solving real-world problems through code.<br>🌱 Currently learning Data Structures & Algorithms, System Design, and AI.<br>📫 Open to internships and collaborative projects.<br>💻 Interested in Software Development, Full-Stack Development, and AI<br>🌟 Always eager to learn and collaborate
+<div align="center">
 
+# 👋 Hi, I'm Sakshi Gupta
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/sakshigupta351) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sakrishi0310@gmail.com) 
+### 💻 Software Developer | Full-Stack Developer | Aspiring SDE
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+<p>
+  <b>Building scalable software • Learning continuously • Solving real-world problems</b>
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<br>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Hey+%F0%9F%91%8B+I'm+Sakshi+Gupta!;Software+Developer+%7C+Full+Stack+Developer+%F0%9F%92%BB;React+%E2%80%A2+Node.js+%E2%80%A2+Python+%E2%80%A2+SQL;Building+Scalable+%26+User-Centric+Applications+%F0%9F%9A%80;Exploring+AI+%26+Intelligent+Systems+%F0%9F%A4%96"/>
+
+<br><br>
+
+<a href="https://github.com/saakshigupta-saa">
+  <img src="https://img.shields.io/badge/GitHub-Sakshi%20Gupta-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/saakshigupta351/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<img src="https://img.shields.io/badge/OPEN%20TO-SDE%20%7C%20FULL--STACK%20%7C%20SOFTWARE%20INTERNSHIPS-2ea44f?style=for-the-badge"/>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=saakshigupta-saa&label=PROFILE%20VIEWS&color=36BCF7&style=flat"/>
+
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+Hey there! 👋 I'm **Sakshi Gupta**, a Computer Science & Data Analytics student at **IIT Patna** and an aspiring **Software Developer** passionate about building reliable, scalable, and user-focused applications.
+
+I enjoy working across the full development lifecycle — from designing responsive interfaces and integrating APIs to building backend services, databases, authentication flows, and AI-powered features.
+
+- 🎓 **BSc Computer Science & Data Analytics @ IIT Patna**
+- 📈 **CGPA: 9.21**
+- 💻 Aspiring **Software Development Engineer**
+- ⚛️ Strong focus on **React, JavaScript & Next.js**
+- 🟢 Building backend systems with **Node.js & Express**
+- 🐍 Comfortable with **Python & Flask**
+- 🗄️ Working with **SQL, MongoDB & REST APIs**
+- 🤖 Exploring **AI-powered software applications**
+- 🚀 Passionate about building and deploying real-world projects
+- 🤝 Open to **Software Development & SDE Internship opportunities**
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### 💻 Languages
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css" />
+
+<br><br>
+
+### ⚛️ Frontend
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind" />
+
+<br><br>
+
+### 🛠️ Backend & APIs
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask" />
+
+<br><br>
+
+### 🗄️ Databases
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+
+<br><br>
+
+### 🤖 AI & Data
+
+<img src="https://skillicons.dev/icons?i=pandas,numpy,opencv,sklearn" />
+
+<br><br>
+
+### ⚙️ Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech Stack |
+|:---|:---|:---|
+| 💬 [**Realtime Chat**](https://github.com/saakshigupta-saa/Realtime-Chat) | Real-time messaging application with instant communication, typing indicators and room-based chat | React, Node.js, Express, Socket.io |
+| 🗄️ [**Data Hub — MongoDB**](https://github.com/saakshigupta-saa/Data-Hub-Mongodb) | RESTful backend API with CRUD operations, MongoDB Atlas, Mongoose and user-post relationships | Node.js, Express, MongoDB, Mongoose |
+| 🎬 [**Cine-Stream**](https://github.com/saakshigupta-saa/Cine-Stream) | Responsive movie discovery platform with search, details, categories, infinite scrolling, favorites and trailers | React, Vite, JavaScript, REST API |
+| 📝 [**Registration Wizard**](https://github.com/saakshigupta-saa/registration-wizard) | Multi-step registration system with real-time validation and modern responsive UI | React, React Hook Form, Zod |
+| 🛒 [**The Shop Zone**](https://github.com/saakshigupta-saa/THE-SHOP-ZONE) | E-commerce SPA with product browsing, cart management, protected routes and persistent state | React, React Router, Context API |
+| 📋 [**Kanban Task Board**](https://github.com/saakshigupta-saa/kanban-task-board) | Trello-inspired task management application with drag-and-drop, search, editing and persistence | React, Vite, dnd-kit |
+| 🤖 [**AI Cover Letter**](https://github.com/saakshigupta-saa/AI-COVER-LETTER) | AI-powered SaaS generating personalized ATS-friendly cover letters using Gemini | Node.js, Express, JavaScript, Gemini API |
+| 🔎 [**GitHub Profile Finder**](https://github.com/saakshigupta-saa/github-profile-finder) | GitHub profile explorer with repository search, profile comparison and Battle Mode | JavaScript, REST API |
+| 💰 [**CashFlow**](https://github.com/saakshigupta-saa/CashFlow) | Personal finance dashboard with expense tracking, analytics, reports and dark/light mode | HTML, CSS, JavaScript |
+| 🖥️ [**Next.js Admin Panel**](https://github.com/saakshigupta-saa/desktop) | Responsive admin dashboard with authentication, protected routes and API integration | Next.js, TypeScript, MUI, Zustand |
+| 🌐 [**Prodesk Landing Page**](https://github.com/saakshigupta-saa/prodesk-landing-page) | Professional multi-page business landing page with responsive UI and dark mode | HTML, CSS, JavaScript |
+| 👤 [**Face Recognition Attendance**](https://github.com/saakshigupta-saa/ATTENDANCE-USING-FACE-RECONITION) | AI-based attendance system using real-time facial recognition | Python, OpenCV |
+
+</div>
+
+---
+
+## 🧩 Software Development Focus
+
+```text
+┌─────────────────────────────────────────────────────────────┐
+│                    SOFTWARE DEVELOPMENT                     │
+├─────────────────────────────────────────────────────────────┤
+│                                                             │
+│  Frontend                                                   │
+│  ├── React / Next.js                                        │
+│  ├── Responsive UI                                          │
+│  ├── State Management                                       │
+│  └── API Integration                                        │
+│                                                             │
+│  Backend                                                    │
+│  ├── Node.js / Express                                      │
+│  ├── Python / Flask                                         │
+│  ├── REST API Development                                   │
+│  └── Authentication & Authorization                         │
+│                                                             │
+│  Database                                                   │
+│  ├── MongoDB / Mongoose                                     │
+│  ├── MySQL                                                  │
+│  └── Data Modeling                                           │
+│                                                             │
+│  Engineering                                                │
+│  ├── Git & GitHub                                            │
+│  ├── API Testing                                             │
+│  ├── Deployment                                              │
+│  └── Problem Solving / DSA                                  │
+│                                                             │
+│  AI Integration                                             │
+│  ├── Gemini API                                              │
+│  ├── AI-powered Applications                                │
+│  └── Intelligent Features                                   │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘

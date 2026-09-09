@@ -38,8 +38,7 @@ Hey there! 👋 I'm **Sakshi Gupta**, a Computer Science & Data Analytics studen
 
 I enjoy working across the full development lifecycle — from designing responsive interfaces and integrating APIs to building backend services, databases, authentication flows, and AI-powered features.
 
-- 🎓 **BSc Computer Science & Data Analytics @ IIT Patna**
-- 📈 **CGPA: 9.21**
+- 🎓 **Computer Science & Data Analytics @ IIT Patna**
 - 💻 Aspiring **Software Development Engineer**
 - ⚛️ Strong focus on **React, JavaScript & Next.js**
 - 🟢 Building backend systems with **Node.js & Express**
